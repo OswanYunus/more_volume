@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "More Volume",
+  "version": "0.1.0",
+  "description": "Boost HTML5 video and audio volume without changing fullscreen behavior.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "More Volume",
+    "default_popup": "src/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
