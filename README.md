@@ -1,9 +1,9 @@
-# More Volume
+
 
 A tiny Chrome/Brave extension that boosts HTML5 video and audio volume without changing fullscreen behavior.
 
 ## Install in Brave or Chrome
-
+NB: Click code and download zip, extract the files and then follow these instructions.
 1. Open `brave://extensions` or `chrome://extensions`.
 2. Turn on **Developer mode**.
 3. Click **Load unpacked**.
